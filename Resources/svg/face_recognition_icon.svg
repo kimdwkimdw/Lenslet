@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 628 578" fill="none" role="img" aria-label="Face recognition user scan icon">
+  <title>Face recognition user scan icon</title>
+  <g fill="#000000">
+    <ellipse cx="305.5" cy="183.5" rx="124.5" ry="134.5"/>
+    <circle cx="504.5" cy="118.5" r="25.5"/>
+    <path d="M174 548H443V530C443 508.5 460.5 491 482 491H512C522 491 530 483 530 473C530 397 431 336 305.5 336C180 336 81 397 81 473C81 483 89 491 99 491H130C151.5 491 174 508.5 174 530V548Z"/>
+  </g>
+  <g stroke="#000000" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M137 31H70C52.3 31 38 45.3 38 63V132"/>
+    <path d="M492 31H559C576.7 31 591 45.3 591 63V132"/>
+    <path d="M38 437V507C38 524.7 52.3 539 70 539H137"/>
+    <path d="M492 539H559C576.7 539 591 524.7 591 507V437"/>
+  </g>
+</svg>
