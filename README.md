@@ -19,10 +19,31 @@ Lenslet is inspired by [kibalabs/scopie](https://github.com/kibalabs/scopie), bu
 ## Requirements
 
 - macOS 13 or later.
-- Xcode command line tools or Xcode with SwiftPM support.
 - Camera permission for Lenslet on first launch.
 
+## Install with Homebrew
+
+```bash
+brew tap kimdwkimdw/tap
+brew trust --cask kimdwkimdw/tap/lenslet
+brew install lenslet
+open /Applications/Lenslet.app
+```
+
+Or use `brew install --cask kimdwkimdw/tap/lenslet` in one command.
+The current release supports Apple Silicon Macs. It is ad-hoc signed and is not
+notarized by Apple; if macOS blocks the first launch, review it in
+**System Settings > Privacy & Security**.
+
+Update with `brew upgrade --cask lenslet` and remove with
+`brew uninstall --cask lenslet`. Your photos in `~/Pictures/Lenslet` are preserved.
+The [Homebrew tap](https://github.com/kimdwkimdw/homebrew-tap) contains the cask and
+release update instructions. This is a third-party tap, so the initial `brew tap`
+and `brew trust` steps are required before using the short `brew install lenslet` command.
+
 ## Build
+
+Building from source requires Xcode command line tools or Xcode with SwiftPM support.
 
 ```bash
 swift test
